@@ -1,0 +1,3 @@
+data_ingestion:
+  queries:
+    queries_folder: "${runtime_params:folder}"
