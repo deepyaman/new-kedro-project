@@ -10,7 +10,7 @@ def create_pipeline(**kwargs) -> Pipeline:
     conf_loader = OmegaConfigLoader(conf_source=conf_path)
     params = conf_loader["parameters"]
     queries_folder = params["data_ingestion"]["queries"]["queries_folder"]
-    import pdb; pdb.set_trace()
+    print(queries_folder)  # Doesn't work right now, don't really expect it to
     return Pipeline(
         [
             Node(

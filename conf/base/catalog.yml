@@ -41,7 +41,7 @@
 
 companies:
   type: pandas.CSVDataset
-  filepath: data/01_raw/companies.csv
+  filepath: data/01_raw/${itertime_params:companies_filename}.csv
 
 reviews:
   type: pandas.CSVDataset
